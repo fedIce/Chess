@@ -1,3 +1,16 @@
+
+## Lobby
+<img width="800" height="410" alt="ezgif-393a50f79e9e01e9" src="https://github.com/user-attachments/assets/0f9852de-083e-47f2-9673-9394adba1145" />
+
+
+## In Game
+<img width="800" height="410" alt="ezgif-3487e1e581e5525e" src="https://github.com/user-attachments/assets/84588a3b-7945-4992-8457-97c2679964ba" />
+
+
+
+
+
+
 # Chess Arena
 
 A real-time chess app for 1v1 and team games, with bot opponents, clocks, spectator mode, accounts, and move explanations.
