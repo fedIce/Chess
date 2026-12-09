@@ -4,7 +4,7 @@ import * as dotenv from 'dotenv';
 import { getDatabase } from './services/database';
 import authRoutes from './routes/auth';
 import gameRoutes from './routes/games';
-import presenceRoutes from './routes/presence';
+import presenceRoutes, { internalRouter as internalRoutes } from './routes/presence';
 import socialRoutes from './routes/social';
 
 dotenv.config();
@@ -43,6 +43,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/games', gameRoutes);
 app.use('/api/presence', presenceRoutes);
 app.use('/api/social', socialRoutes);
+app.use('/api/internal', internalRoutes);
 
 // 404 handler
 app.use((req, res) => {

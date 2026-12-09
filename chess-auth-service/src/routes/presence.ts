@@ -192,3 +192,31 @@ router.post('/cleanup', verifyInternalCall, (req, res: Response) => {
 });
 
 export default router;
+
+// ==========================================
+// Internal friend list endpoint (for C++ server)
+// ==========================================
+import { Router as InternalRouter } from 'express';
+import { SocialService } from '../services/socialService';
+
+export const internalRouter = InternalRouter();
+const socialService = new SocialService();
+
+// Get friend IDs for a user (internal endpoint for C++ server)
+internalRouter.get('/friends/:userId', verifyInternalCall, (req, res: Response) => {
+  try {
+    const { userId } = req.params;
+    const friends = socialService.getFriendList(userId);
+
+    // Return just the friend IDs
+    const friendIds = friends.map(f => f.friend_id);
+
+    res.json({
+      success: true,
+      friend_ids: friendIds
+    });
+  } catch (error: any) {
+    console.error('Error fetching friends:', error);
+    res.status(500).json({ error: error.message });
+  }
+});

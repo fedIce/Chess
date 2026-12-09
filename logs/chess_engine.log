@@ -1,0 +1,14 @@
+[2026-01-29 00:53:57.032] [info] [35628] Logger initialized: level=info, file=logs/chess_engine.log
+[2026-01-29 00:53:57.032] [info] [35628] Chess Engine Server started
+[2026-01-29 00:53:57.032] [info] [35628] ExplanationClient initialized with service URL: http://127.0.0.1:8083
+[2026-01-29 00:53:57.032] [info] [35628] Starting UCI mode
+[2026-01-29 00:53:57.035] [warning] [35628] AI service is NOT available - will use fallback (first legal move)
+[2026-01-29 00:53:57.040] [info] [35628] Explanation service is available (Backend: gemini, Model: gemini-2.5-flash)
+[2026-01-29 00:53:57.040] [info] [35628] Chess Engine Server stopped
+[2026-01-29 00:54:22.825] [info] [21292] Logger initialized: level=info, file=logs/chess_engine.log
+[2026-01-29 00:54:22.825] [info] [21292] Chess Engine Server started
+[2026-01-29 00:54:22.825] [info] [21292] ExplanationClient initialized with service URL: http://127.0.0.1:8083
+[2026-01-29 00:54:22.825] [info] [21292] Starting UCI mode
+[2026-01-29 00:54:22.827] [warning] [21292] AI service is NOT available - will use fallback (first legal move)
+[2026-01-29 00:54:22.830] [info] [21292] Explanation service is available (Backend: gemini, Model: gemini-2.5-flash)
+[2026-01-29 00:54:22.830] [info] [21292] Chess Engine Server stopped
